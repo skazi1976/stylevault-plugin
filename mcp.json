@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "stylevault": {
+      "type": "http",
+      "url": "https://stylevaultdeals.com/mcp"
+    }
+  }
+}
