@@ -1,0 +1,24 @@
+{
+  "name": "stylevault",
+  "displayName": "StyleVault",
+  "version": "1.0.0",
+  "description": "Find human hair wigs on AliExpress with starting prices for your delivery country, and read StyleVault's wig and hair loss guides in 6 languages (remote MCP server, no account).",
+  "author": {
+    "name": "StyleVault",
+    "email": "hello@stylevaultdeals.com"
+  },
+  "homepage": "https://stylevaultdeals.com/mcp",
+  "repository": "https://github.com/skazi1976/stylevault-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "wigs",
+    "human-hair",
+    "hair-loss",
+    "aliexpress",
+    "shopping",
+    "product-search",
+    "multilingual",
+    "mcp"
+  ]
+}
