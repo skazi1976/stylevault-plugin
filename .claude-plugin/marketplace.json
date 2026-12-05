@@ -1,0 +1,15 @@
+{
+  "name": "stylevault",
+  "owner": {
+    "name": "StyleVault",
+    "email": "hello@stylevaultdeals.com"
+  },
+  "description": "StyleVault: find human hair wigs and read wig and hair loss guides from Claude Code.",
+  "plugins": [
+    {
+      "name": "stylevault",
+      "source": "./",
+      "description": "Find human hair wigs on AliExpress with starting prices for your delivery country, and read StyleVault's wig and hair loss guides in 6 languages (remote MCP server, no account)."
+    }
+  ]
+}
